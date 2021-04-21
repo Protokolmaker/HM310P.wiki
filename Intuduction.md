@@ -1,4 +1,4 @@
-Welcome to the HM310P wiki!
+<h2>Welcome to the HM310P wiki!<h2>
 This Programm ist just to control a Powersupply with python 
 Supported devices:
 <ul>
