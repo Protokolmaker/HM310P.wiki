@@ -5,3 +5,10 @@ Supported devices:
    <li>HM310P</li>
    <li>HM305P</li>
 </ul> 
+Supported Operating systems
+<ul>
+  <li>Windows<li>
+  <li>Linux<li>
+  <li>MacOS<li>
+<ul>
+But you must change the usb port to use it
