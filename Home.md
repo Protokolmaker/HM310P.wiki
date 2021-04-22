@@ -10,5 +10,5 @@ Supported Operating systems
   <li>Windows</li>
   <li>Linux</li>
   <li>MacOS</li>
-<ul>
+</ul>
 But you must change the usb port to use it
