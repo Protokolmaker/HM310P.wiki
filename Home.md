@@ -7,8 +7,8 @@ Supported devices:
 </ul> 
 Supported Operating systems
 <ul>
-  <li>Windows<li>
-  <li>Linux<li>
-  <li>MacOS<li>
+  <li>Windows</li>
+  <li>Linux</li>
+  <li>MacOS</li>
 <ul>
 But you must change the usb port to use it
