@@ -5,6 +5,11 @@ Supported devices:
    <li>HM310P</li>
    <li>HM305P</li>
 </ul> 
+Maby
+<ul>
+  <li>RS310p</li>
+  <li>RS305p</li>
+</ul>
 Supported Operating systems
 <ul>
   <li>Windows</li>
