@@ -92,4 +92,4 @@ returns the slave address of the power supply
 
 **x.set_communicationaddress(value)**:  
 sets the power supplys slave address to value (max=250)  
-**Waning**:Add the moment you have to set it back manualy 
+**Waning**:  Add the moment you have to set it back manualy 
