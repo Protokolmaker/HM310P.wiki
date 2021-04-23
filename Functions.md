@@ -69,4 +69,27 @@ sets the overpowerprotection to value  (32bis with 2 behind the .  )
 **x.get_set_overpowerprotection()**:  
 returns the value that was last set by set_overpowerprotection()
 
-**x.set_overpowerprotection()**:
+**x.get_overpowerprotection()**:  
+returns a 1or0 that indicates if the OPP(OverPowerProtection) is on(1) or off(0)  
+
+### Protection
+**x.get_overtemperaturprotection()**:  
+returns a 1or0 that indicates if the OTP(OverTemperatureProtection) is on(1) or off(0)  
+  
+**x.get_shortcircuitprotection()**:  
+returns a 1or0 that indicates if the STP(ShortCircuitProtection) is on(1) or off(0)  
+  
+## Unusual functions  
+**x.get_specification()**:
+returns max V and max A (first half V, second half A) return exsample 3010 (30V; 10A)  
+  
+**x.get_tailclassification()**  
+**x.get_decimalpointdigitcopacity()**  
+  
+### Slave address
+**x.get_set_communicationaddress()**:  
+returns the slave address of the power supply  
+
+**x.set_communicationaddress(value)**:  
+sets the power supplys slave address to value (max=250)  
+**Waning**:Add the moment you have to set it back manualy 
